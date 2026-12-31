@@ -29,10 +29,24 @@ for word,frequency in word_frequency.items():
 
 # Exercise 4.  Group a list of orders by customer: {"Ana": [101, 103], "Ravi": [102]}.
 
+orders=[("Ana", 101), ("Ravi", 102), ("Ana", 103)]
+
+group_orders={}
+
+for customer,order in orders:
+    if customer in group_orders:
+        group_orders[customer].append(order)
+    else:
+        group_orders[customer]=[order]
+print("Group of orders by customer: ", group_orders)
 
 
-
-
+# Grouping with setdefault.
+orders=[("Ana", 101), ("Ravi", 102), ("Ana", 103)]
+orders_by_customer={}
+for customer,order in orders:
+    orders_by_customer.setdefault(customer,[]).append(order)
+print("Orders by customer: ", orders_by_customer)
 
 
 # Exercise 5.  Find the unique cities in a list of customers with a set.
@@ -57,4 +71,23 @@ for product, quantity in cart.items():
         print(f"{product} -> {line_total}")
 print("Total value", total_value)
 
+#cart total
+cart = {"Toycar": 2, "Puzzle": 1}
+prices = {"Toycar": 250, "Puzzle": 100, "Ball": 50}
 
+total_value = 0
+for product, quantity in cart.items():
+    if product in prices:
+        line_total = quantity * prices[product]
+        total_value += line_total
+        print(f"{product} X {quantity} = ${line_total:.2f}")
+    else:
+        print(f"Product {product} has no price")
+print(f"Total value:${total_value:.2f}")
+
+# List inside a dictionary.
+
+categories={"Toys":["Toy car"],"Baby":["Stroller"]}
+categories["Toys"].append("Puzzle")
+print(categories)
+print(categories["Toys"])
