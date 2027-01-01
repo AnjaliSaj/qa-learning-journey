@@ -28,3 +28,14 @@ I practised 3 commits in a local practice folder.
   - ecace5f Add ball to cart
   - c3ec245 Add Puzzle to cart
   - 61c9a99 Add cart file
+
+    
+Branch: a separate line of work, so I can make changes without breaking `main`.
+
+`git branch name`: makes a new branch.
+
+`git checkout name`: moves me to that branch.
+
+`git merge name`: brings that branch into the branch I am on now.
+
+- Rebase: moves my commits on top of another branch, so the history is a straight line.
