@@ -51,8 +51,8 @@ Example: the bug "expired coupon is accepted" is fixed.
 | Usability | Is it easy to use? | A new user can find the search box easily |
 | Security | Is the data safe? | The account is locked after 3 failed login attempts |
 
-- Black-box testing: It is also called functional testing/behavioral testing.It is verifying functionality against requirement specification(testing without looking at the code).
-- White-box testing: It is also called unit testing/structural testing/glass box testing/transparent testing/open-box testing. It is testing with the code and its paths.
+- Black-box testing: also called behavioral testing. I test against the requirements, without looking at the code.
+- White-box testing: also called structural, glass-box or open-box testing. I test with the code and its paths. Developers often use it in unit tests.
 
 ## Verification and validation
 
